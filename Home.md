@@ -129,4 +129,6 @@ Esta es la versión instalada:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I07-Kicad-version.png)  
 
+Es la última estable, del 8 de Noviembre de 2023
+
 
