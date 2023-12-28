@@ -18,7 +18,84 @@ https://www.youtube.com/watch?v=3FGNw28xBr0
 
 Ya voy recordando lo básico, sin embargo no tengo claro cómo va lo de los modelos 3D... no consigo verlos.. He añadido una Resistencia con su footprint, pero no consigo que se ve en 3D... el componente es el mismo que el del tutorial... Algo estoy haciendo mal. Tengo que averiguar qué...
 
+### Instalación desde cero
 
+La version la tenía instalada desde la tienda de ubuntu, pero lo voy a instalar desde 0 de otro modo... me voy a la web oficial de Kicad a ver qué pone ahí:
 
+https://www.kicad.org/
+
+En el repositorio oficial de ubuntu lo que tienen es kicad 6... pero yo quiero el último: el 7
+
+Lo voy a instalar desde el PPA de ubuntu:
+
+```
+sudo add-apt-repository ppa:kicad/kicad-7.0-releases
+sudo apt update
+sudo apt install kicad
+```
+
+Esto es lo que obtendo en la última fase:
+
+```
+$ sudo apt install kicad
+Reading package lists... Done
+Building dependency tree... Done
+Reading state information... Done
+The following additional packages will be installed:
+  kicad-demos kicad-doc-en kicad-footprints kicad-libraries kicad-packages3d
+  kicad-symbols kicad-templates libfreeimage3 libngspice-kicad
+  libocct-data-exchange-7.5 libocct-foundation-7.5
+  libocct-modeling-algorithms-7.5 libocct-modeling-data-7.5 libocct-ocaf-7.5
+  libocct-visualization-7.5 libodbc2 libodbcinst2 libtbb2 libtbbmalloc2
+  libwxbase3.2-1 libwxgtk-gl3.2-1 libwxgtk3.2-1 python3-wxgtk4.0 unixodbc
+  unixodbc-common
+Suggested packages:
+  extra-xdg-menus kicad-libraries odbc-postgresql tdsodbc wx3.0-doc
+The following NEW packages will be installed:
+  kicad kicad-demos kicad-doc-en kicad-footprints kicad-libraries
+  kicad-packages3d kicad-symbols kicad-templates libfreeimage3
+  libngspice-kicad libocct-data-exchange-7.5 libocct-foundation-7.5
+  libocct-modeling-algorithms-7.5 libocct-modeling-data-7.5 libocct-ocaf-7.5
+  libocct-visualization-7.5 libodbc2 libodbcinst2 libtbb2 libtbbmalloc2
+  libwxbase3.2-1 libwxgtk-gl3.2-1 libwxgtk3.2-1 python3-wxgtk4.0 unixodbc
+  unixodbc-common
+0 upgraded, 26 newly installed, 0 to remove and 7 not upgraded.
+Need to get 565 MB of archives.
+After this operation, 6.497 MB of additional disk space will be used.
+Do you want to continue? [Y/n] 
+```
+
+Veo los paquetes kicad-libraries, kicad-symbols, kicad-footprints y kicad-packages3d... eso quiere decir que al instalar kicad ya se instalan las bibliotecas, o al menos algunas de ellas... ¿Dónde se instalan?
+
+Desde Synaptic veo estos nuevos paquetes instalados y puedo acceder a sus propiedades para ver dónde se instalan:
+
+* **Modelos 3D**: /usr/share/kicad/3dmodels/
+* **Símbolos**: /usr/share/kicad/symbols
+* **Footprints**: /usr/share/kicad/footprints
+
+Antes de arrancar Kicad voy inspeccionar los modelos 3D...
+
+Vamos a centrarnos en LEDs de 3mm. Todos los LEDs Through hole están en esta carpeta: `/usr/share/kicad/3dmodels/LED_THT.3dshapes`
+
+En concreto nos vamos a centrar en estos dos ficheros:
+
+```bash
+obijuan@Hoth:/usr/share/kicad/3dmodels/LED_THT.3dshapes
+$ ls LED_D3.0mm.*
+LED_D3.0mm.step  LED_D3.0mm.wrl
+```
+En principio el step se debería abrir sin problemas desde FreeCAD. Para ello primero los copiamos a este repositorio local de pruebas:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-Kicad/3D/LEDS
+$ cp /usr/share/kicad/3dmodels/LED_THT.3dshapes/LED_D3.0mm.* .
+obijuan@Hoth:~/Develop/Learn-Kicad/3D/LEDS
+$ ls
+LED_D3.0mm.step  LED_D3.0mm.wrl
+```
+
+Ahora lo importamos en FreeCAD 0.21.1
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I03-Freecad-LED.png)  
 
 
