@@ -106,3 +106,16 @@ He creado un cuerpo y he insertado el led dentro, por lo que aparece como una `B
 
 Efectivamente es un LED de 3mm, con una base de 3.8mm. La separación de las patas es de 2.54mm (el paso estándar)
 
+### Arrancando Freecad recién instalado
+
+Lo ejecutamos desde la línea de comandos:
+
+```bash
+obijuan@Hoth:~/Develop/Learn-Kicad/3D/LEDS
+$ kicad
+```
+
+La primera vez nos aparece esta ventana:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I05-Kicad-inicio.png)  
+
