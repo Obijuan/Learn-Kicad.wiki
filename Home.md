@@ -98,4 +98,11 @@ Ahora lo importamos en FreeCAD 0.21.1
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I03-Freecad-LED.png)  
 
+Vamos a comprobar las dimensiones, a ver si está a escala
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I04-Freecad-LED-sketch.png)  
+
+He creado un cuerpo y he insertado el led dentro, por lo que aparece como una `BaseFeature` y puedo insertar sus elementos como geometrías externas en un boceto, y así obtener sus dimensiones
+
+Efectivamente es un LED de 3mm, con una base de 3.8mm. La separación de las patas es de 2.54mm (el paso estándar)
 
