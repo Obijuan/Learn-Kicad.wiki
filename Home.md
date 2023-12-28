@@ -135,3 +135,7 @@ Creamos el proyecto **01-led**, que simplemente es para trastear con el LED
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I08-Kicad-led.png)  
 
+Vamos a echar un vistazo a los footprints... Pinchamos en la herramienta **FootPrint Editor**. Nos aparece el siguiente diálogo:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I09-Kicad-footprint-editor.png)  
+
