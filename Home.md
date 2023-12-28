@@ -36,7 +36,7 @@ sudo apt install kicad
 
 Esto es lo que obtendo en la última fase:
 
-```
+```bash
 $ sudo apt install kicad
 Reading package lists... Done
 Building dependency tree... Done
