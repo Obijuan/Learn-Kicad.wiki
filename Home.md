@@ -119,3 +119,14 @@ La primera vez nos aparece esta ventana:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I05-Kicad-inicio.png)  
 
+Lo dejo como está y le doy al OK
+
+Luego me pregunta si quiero que se consulten las actualizaciones de plug-ins al arrancar... Le digo que NO. Me aparece la ventana inicial, similar a la que tenía antes:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I06-Kicad-main.png)  
+
+Esta es la versión instalada:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I07-Kicad-version.png)  
+
+
