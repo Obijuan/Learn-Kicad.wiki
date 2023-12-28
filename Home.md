@@ -139,3 +139,11 @@ Vamos a echar un vistazo a los footprints... Pinchamos en la herramienta **FootP
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I09-Kicad-footprint-editor.png)  
 
+Dejamos marcada la opción por defecto. Pincho en OK
+
+Se abre el Footprint editor:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I10-Kicad-footprint-editor.png)  
+
+
+
