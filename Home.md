@@ -131,4 +131,7 @@ Esta es la versión instalada:
 
 Es la última estable, del 8 de Noviembre de 2023
 
+Creamos el proyecto **01-led**, que simplemente es para trastear con el LED
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I08-Kicad-led.png)  
 
