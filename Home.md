@@ -171,5 +171,9 @@ En el sistema todo está instalado en `/usr/share/kicad'  como ya habíamos vist
 
 Los directorios están vacíos... Entiendo que ahí es donde se guardan las bibliotecas locales
 
+Ahora pincho en **Preferences/Manage Symbol libraries**:
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I2-sch-paths-symbols.png)  
+
+Ahí es donde están los paths de TODAS las bibliotecas de símbolos para usar en el esquemático. Por defecto todos los símbolos están en el path `/usr/share/kicad/symbols`. Pero es ahí donde podemos añadir nuestras propias bibliotecas de símbolos. Si usamos la variable del sistema **KIPRJMOD** nos apunta al proyecto actual, y ahí podemos colocar nuestras bibliotecas
 
