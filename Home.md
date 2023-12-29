@@ -155,5 +155,21 @@ Y ahora le damos a **View/3D Viewer**... y ... ¡¡Ahora ya SÍ QUE SALE!!! 😀
 
 ## Jueves, 29-Dic-2023
 
+Ayer a última hora estuve trasteando con kicad y empecé a recordar muchas cosas... La versión 7 no ha cambiado tanto, es similar a las anteriores
+
+Abrimos el editor de esquemáticos pinchando en el fichero `01-led.kicad_sch`. Se abre el programa y nos aparece el mismo diálogo que antes. Lo dejamos todo como está por defecto y le damos al OK
+
+Dentro del editor vamos a echar un vistazo a los path y directorio de los componentes, para familiarizarnos con las bibliotecas. Pinchamos en **Preferences/Configure paths** y nos aparece esta información:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I0-sch-paths.png)  
+
+Son las variables del sistema que se pueden usar dentro de Kicad, y que apuntan a las rutas donde están todos los componentes
+
+En el sistema todo está instalado en `/usr/share/kicad'  como ya habíamos visto. Pero veo que también existe el directorio local `~/.local/share/kicad/7.0`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I1-sch-paths-nautilus.png)  
+
+Los directorios están vacíos... Entiendo que ahí es donde se guardan las bibliotecas locales
+
 
 
