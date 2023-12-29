@@ -191,7 +191,25 @@ Nos vamos a la parte de la derecha y pinchamos en el icono de **Add a Symbol** (
 
 Se nos abre una ventana con todas las bibliotecas de símbolos disponibles
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I4-sch-add-symbol.png)  
 
+Podemos buscar manualmente viendo todos los símbolos que hay en todas las bibliotecas, pero lo mejor es hacerlo con la herramienta de búsqueda. Escribimos LED y vemos todo lo que sale:
 
-Podemos buscar manualmente, pero lo mejor es hacerlo automáticam
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I07-sch-search-led.png)  
+
+El primero que aparece es justo lo que necesitamos. Desplazándonos hacia arriba vemos que este LED se encuentra en la biblioteca `device`. . Pinchamos en OK y lo colocamos. Por defecto queda seleccionado (en azul)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I07-sch-led.png)  
+
+Como está seleccionado por defecto, en la parte inferior vemos su información. Efectivamente comprobamos que está en la biblioteca de símbolos **device**. También vemos que NO tiene asignado ningún footprint
+
+Si nos vamos a la carpeta donde están las bibliotecas de símbolos (`/usr/share/kicad/symbols`) encontramos el fichero `Device.kicad_sym` que es el que contiene el led
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I08-nautilus-device.png)  
+
+Es un fichero de texto. Lo abrimos y buscamos el LED:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I09-led-symbol.png)  
+
+Ahí lo encontramos, en la línea 19371
 
