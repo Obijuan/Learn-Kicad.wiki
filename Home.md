@@ -153,4 +153,7 @@ Y ahora le damos a **View/3D Viewer**... y ... ¡¡Ahora ya SÍ QUE SALE!!! 😀
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I12-Kicad-footprint-editor-led-3D.png)  
 
+## Jueves, 29-Dic-2023
+
+
 
