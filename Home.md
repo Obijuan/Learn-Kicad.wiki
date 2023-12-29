@@ -213,3 +213,15 @@ Es un fichero de texto. Lo abrimos y buscamos el LED:
 
 Ahí lo encontramos, en la línea 19371
 
+
+(TODO)
+- Asignar un footprint
+- Colocar otro led
+- Colocar masa
+- Colocar power-flag
+- Colocar conectores
+- Asignar footprint a conectores
+
+
+
+
