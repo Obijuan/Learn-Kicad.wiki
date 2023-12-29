@@ -177,3 +177,21 @@ Ahora pincho en **Preferences/Manage Symbol libraries**:
 
 Ahí es donde están los paths de TODAS las bibliotecas de símbolos para usar en el esquemático. Por defecto todos los símbolos están en el path `/usr/share/kicad/symbols`. Pero es ahí donde podemos añadir nuestras propias bibliotecas de símbolos. Si usamos la variable del sistema **KIPRJMOD** nos apunta al proyecto actual, y ahí podemos colocar nuestras bibliotecas
 
+También he descubierto que en el directorio `~/.configu/Kicad/7.0` se encuentran todos los ficheros de configuración
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I05-nautilus-config.png)  
+
+En particular, ahí están los ficheros `sym-lib-table` y `fp-lib-table` que contienen el índice con las rutas de cada biblioteca (de símbolos y de footprints)
+
+### Colocando un led en el esquemático
+
+Nos vamos a la parte de la derecha y pinchamos en el icono de **Add a Symbol** (Shortcut A)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I3-sch-add-symbol.png)  
+
+Se nos abre una ventana con todas las bibliotecas de símbolos disponibles
+
+
+
+Podemos buscar manualmente, pero lo mejor es hacerlo automáticam
+
