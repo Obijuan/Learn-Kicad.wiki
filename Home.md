@@ -275,6 +275,16 @@ Duplicamos el símbolo de GND, mediante copy-paste, para usar uno por cada led
 
 Para activar los LEDs necesitamos llevar la señal por un conector de 2 pines
 
+Para añadirlo pinchamos en el icono de añdir componente y los buscamos escribiendo `connector`. Encontramos un conector hembra de 2 pines, cuyo nombre es `Conn_01x02_Socket`. Es el que utilizaremos. 
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I11-conn.png)  
+
+Pinchamos en OK y lo colocamos
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I12-conn.png)  
+
+
+
 (TODO)
 - Colocar power-flag
 - Colocar conectores
