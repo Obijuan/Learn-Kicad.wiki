@@ -291,6 +291,9 @@ Buscamos por `conn`. Encontramos la biblioteca **Connector_PinSocket_2.54mm**. A
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I12-sch-conn-footprint.png)  
 
+Finalizamos la asignación y lo comprobamos
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I13-sch-conn-footprint.png)  
 
 
 (TODO)
