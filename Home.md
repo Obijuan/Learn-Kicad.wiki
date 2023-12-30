@@ -283,12 +283,14 @@ Pinchamos en OK y lo colocamos
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I12-conn.png)  
 
+### Asignar footprint al conector de los leds
+
 
 
 (TODO)
+- Colocar conector de GND
 - Colocar power-flag
-- Colocar conectores
-- Asignar footprint a conectores
+
 
 
 
