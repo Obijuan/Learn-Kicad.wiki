@@ -305,8 +305,23 @@ Añadimos un segundo conector para las señales de GND. Usamos el mismo conector
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I15-sch-conn-gnd.png)  
 
+### Orientar los componentes
+
+Los leds los vamos a poner en vertical, y también los conectores. Los seleccionamos individualmente y los rotamos con la tecla `R`. Con la tecla `M` los movemos. Esto también aplica a los cambos de los símbolos, que se pueden rotar y mover de forma individual
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I15-sch-placement.png)  
+
+### Conectar los componentes
+
+Ahora hay que unir los símbolos mediante cables. Pinchamos en el icono de la derecha **add a wire** (También con la tecla `W`)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I15-sch-wire.png)  
+
+Este es el circuito resultante. He añadido otro GND para el conector de GND
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I16-sch-circuit.png)  
+
 (TODO)
-- Colocar conector de GND
 - Colocar power-flag
 
 
