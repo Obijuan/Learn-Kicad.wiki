@@ -285,6 +285,12 @@ Pinchamos en OK y lo colocamos
 
 ### Asignar footprint al conector de los leds
 
+Ahora vamos a buscar el footprint del conector para los LEDs y asignárselo. Hacemos lo mismo que antes: seleccionar el conector, doble click, seleccionar el campo footprint y apretar el botón para buscarlo
+
+Buscamos por `conn`. Encontramos la biblioteca **Connector_PinSocket_2.54mm**. Ahí están todos los conectores hembra, con paso de 2.54mm. Seleccionamos el que tiene 1 fila de 2 pinews verticales, pasante (thoughhole): `PinSocket_1x02_P2.54mm_Vertical`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I12-sch-conn-footprint.png)  
+
 
 
 (TODO)
