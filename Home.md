@@ -265,6 +265,16 @@ Colocamos el símbolo de GND cerca del LED
 
 En la parte inferior vemos su descripción. No tienen ningún footprint asignado (ni se lo vamos a asignar)
 
+### Duplicar símbolo GND
+
+Duplicamos el símbolo de GND, mediante copy-paste, para usar uno por cada led
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I10-GND2.png)  
+
+### Conector de las señales de los leds
+
+Para activar los LEDs necesitamos llevar la señal por un conector de 2 pines
+
 (TODO)
 - Colocar power-flag
 - Colocar conectores
