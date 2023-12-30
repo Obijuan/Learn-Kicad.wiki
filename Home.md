@@ -299,6 +299,11 @@ Finalizamos la asignación y lo comprobamos
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I13-sch-conn-footprint.png)  
 
+### Colocar conector de GND
+
+Añadimos un segundo conector para las señales de GND. Usamos el mismo conector: uno hembra vertical de 2 pines, de paso 2.54mm. Por ello hacemos copy-paste
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I15-sch-conn-gnd.png)  
 
 (TODO)
 - Colocar conector de GND
