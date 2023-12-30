@@ -241,10 +241,31 @@ Pinchamos en OK. La asociación ya está hecha. Vamos a comprobarlo. Pinchamos e
 
 El símbolo LED está asociado al footprint LED_D3.0mm
 
+### Colocar un segundo led
+
+El objetivo es crear una mini-placa con 2 LEDs, que tenga conectores para controlarla desde la placa Alhambra-II. Lo siguiente que hacemos el colocar un sgundo led, igual al primero. Así lo vamos a duplicar con copy-paste
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I06-sch-two-leds.png) 
+
+Al hacer el copy-paste, la referencia se incrementa (Pasa de D1 a D2), y vemos que el footprint asignado se mantiene
+
+### Colocar símbolo GND
+
+Cada LED está conectado a GND por un lado, y al pin del conector por el otro lado. Vamos a colocar primero el símbolo GND. Pinchamos en la parte de la derecha en el icono de GND:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I07-GND.png)  
+
+Se nos abre la ventana para seleccionar los símbolos asociados a la alimentación. Escribimos `GND`. Pinchamos en GND y luego en OK
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I08-GND.png)  
+
+Colocamos el símbolo de GND cerca del LED
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I09-GND.png)  
+
+En la parte inferior vemos su descripción. No tienen ningún footprint asignado (ni se lo vamos a asignar)
 
 (TODO)
-- Colocar otro led
-- Colocar masa
 - Colocar power-flag
 - Colocar conectores
 - Asignar footprint a conectores
