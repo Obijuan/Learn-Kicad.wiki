@@ -215,14 +215,34 @@ Ahí lo encontramos, en la línea 19371
 
 ## Sábado, 30-Dic-2023
 
-### Encontrar un Footprint para el led
+### Asignar un footprint al led
 
+Queremos utilizar un led de 3mm, en posición vertical. El footprint ya lo hemos encontrado previamente: es el `led_D3.0mm`. Para asignárselo a nuestro led en el esquemático hacemos doble click en el símbolo. Se abre la ventana **Symbol properties**:
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I01-led-properties.png)  
 
+Aquí encontramos todos los campos por defecto que tiene el componente: Referencia, valor, footprint... Se pueden añadir o eliminar campos
+
+Seleccionamos el campo footprint:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I02-led-properties-footprint.png)  
+
+En la derecha aparece un botón. Lo pulsamos. Nos aparece una nueva ventana con los footprints. Escribimos `led` en caja de texto de filtrado. Luego pinchamos en LED_THT, y en la nueva caja de texto escribimos `led_d3`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I03-led-properties-footprint.png)  
+
+Pinchamos en el nombre del footprint: `LED_D3.0mm`. Ahora nos aparece el nombre del footprint en la ventana de propiedades
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I04-led-properties-footprint.png)  
+
+Pinchamos en OK. La asociación ya está hecha. Vamos a comprobarlo. Pinchamos en el LED del esquemático y vemos sus valores en la parte inferior
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I05-sch-led-footprint.png)  
+
+El símbolo LED está asociado al footprint LED_D3.0mm
 
 
 (TODO)
-- Asignar un footprint
 - Colocar otro led
 - Colocar masa
 - Colocar power-flag
