@@ -153,7 +153,7 @@ Y ahora le damos a **View/3D Viewer**... y ... ¡¡Ahora ya SÍ QUE SALE!!! 😀
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-28-I12-Kicad-footprint-editor-led-3D.png)  
 
-## Jueves, 29-Dic-2023
+## Viernes, 29-Dic-2023
 
 Ayer a última hora estuve trasteando con kicad y empecé a recordar muchas cosas... La versión 7 no ha cambiado tanto, es similar a las anteriores
 
@@ -212,6 +212,13 @@ Es un fichero de texto. Lo abrimos y buscamos el LED:
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-29-I09-led-symbol.png)  
 
 Ahí lo encontramos, en la línea 19371
+
+## Sábado, 30-Dic-2023
+
+### Encontrar un Footprint para el led
+
+
+
 
 
 (TODO)
