@@ -372,6 +372,40 @@ Se nos abre la herramienta para crear PCBs
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I09-pcb-ini.png)  
 
+### Importando los componentes en el PCB
+
+Pinchamos en la opción **Tools/Update PCB from schematics**. Se nos abre esta nueva ventana:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I10-pcb-import.png)  
+
+Se comprueba que no haya problemas. En nuestro caso está todo ok: Cada símbolo del esquemático tiene asignado su footprint. Vemos que hay 0 errores y 0 warnings. Pinchamos en el botón de **Update PCB** y cerramos la ventana
+
+Se nos importan todos los componentes y los ponemos en el centro de la pantalla:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I11-pcb-import.png)  
+
+Hacemos zoom para verlo mejor, con la rueda del ratón:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I12-pcb-place.png)  
+
+### Colocando los componentes
+
+Por defecto todos los componentes están seleccionados. Los deseleccionamos (ESC) y los vemos en 3D para ver qué pinta tienen. Pinchamos en **View/3D viewer**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I13-pcb-place-3D.png)  
+
+Ahora tenemos que colocar los componenets en las posiciones que queramos. Para ello tenemos que tener claro qué placa queremos hacer... La placa que quiero hace es para conectarse a la Alhambr-II. Los conectores hembra tienen que ir en la cara inferior para conectarse a los pines machos de los pines (a los 2 de GND y los 2 blancos de señal). Los leds los quiero pone en la parte superior
+
+Movemos los componentes con la tecla `M` y los rotamos con `R`. Este es mi placement original:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I14-pcb-place.png)  
+
+Y así se ve en 3D:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I15-pcb-board-3D.png)  
+
+Nos fijamos en el error que aparece: Es debido a que no hemos creado la base de la placa
+
 
 
 
