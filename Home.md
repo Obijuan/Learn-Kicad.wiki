@@ -446,4 +446,11 @@ Lo vemos en 3D:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I20-pcb-3D.png)  
 
+### Ajustes estéticos
+
+Las referencias de los LEDs las movemos y rotamos para que queden mejor:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I21-pcb-refs.png)  
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I22-pcb-refs-3D.png)  
+
 
