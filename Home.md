@@ -329,10 +329,38 @@ Una vez que tenemos un primer diseño hecho, hay que comprobar que no tiene erro
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I01-sch-ERC.png)  
 
+Nos aparece esta ventana. Pinchamos en el botón **Run ERC** para comenzar las pruebas
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I02-sch-ERC.png)  
+
+Nos aparece un mensaje de error:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I03-sch-ERC.png)  
+
+```
+Error: Input Power pin not driven by any Output Power Pins  
+   Symbol #PWR01 Hidden pin 1 [GND, Power input, Line]
+```
+
+El error se debe a que nuestro circuito no tiene especificados qué pines son de alimentación. En todo circuito debe existir una alimentación externa. Normalmente los circuitos tiene dos pines de alimentación: el positivo +  y el negativo (gnd). En nuestro caso sólo tenemos 1 pin de alimentación: el - (GND)
+
+En el esquemático nos aparece una flecha roja indicando exactamente dónde está el error. Resulta que ese símbolo de GND no está conectado a una fuente de alimentación
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I04-sch-ERC.png)  
 
 
-(TODO)
-- Colocar power-flag
+Tenemos que indicar explícitamente en Kicad cuál es este pin de alimentación negativo. Esto lo hacemos con el componente **POWER_FLAG**. Pinchamos en el icono de añadir alimentación (el mismo que usamos con GND) y buscamos `flag`:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I05-sch-power-flag.png)  
+
+Pinchamos en OK y colocamos el símbolo **POWER_FLAG** conectándolo a cualquier símbolo de GND. Yo lo voy a poner en el conector J2. El circuito queda así:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I06-sch-power-flag.png)  
+
+Ahora volvemos a pasar los test. En la ventana que aparece seguirá estándo el error anterior. Pinchamos en **Delete all markers** y luego en **Run ERC**. Aparecerá temporalmente la lista de comprobaciones y luego la pantalla se nos queda en negro, indicando **0 errores** y **0 warnings**:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I07-sch-ERC.png)  
+
+¡Ya tenemos nuestro circuito listo!
 
 
 
