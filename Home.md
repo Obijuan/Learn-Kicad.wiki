@@ -422,10 +422,28 @@ Si ahora lo vemos en 3D ya no nos sale el error anterior. La placa es exactament
 
 ### Situando los conectores en la cara inferior
 
-Seleccionamos uno de los conectores (por ejemplo el J2) y editamos sus propiedades con la tecla `E`. Desmarcamos el check del valor: no queremos que se vea. Así el PCB queda más limpio. En la parte inferior cambiamos el componente a la cara de atrás (Back)
+Seleccionamos uno de los conectores (por ejemplo el J2) y editamos sus propiedades con la tecla `E`. Desmarcamos el check del valor: no queremos que se vea. Así el PCB queda más limpio. En la parte inferior cambiamos el componente a la cara de atrás (Back). Lo rotamos y movemos para alinearlo
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I17-pcb-back.png)  
 
+Así es como queda la placa ahora. Vemos que la referencia del componente (J2) está al revés (como vista a través de un espejo) y que ha cambiado de color. Es porque se encuentra en la cara inferior, y no en la superior
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I18-pcb-back-j2.png)  
+
+Echamos un vistazo al modelo 3D para ver cómo queda ahora:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I18-pcb-back-j2-3D.png) 
+
+Efectivamente el conector J2 está en la cara inferior, y su referencia se lee bien desde la cara inferior
+
+Repetimos el proceso con el conector J1
+
+Así es como queda la placa. El valor de los LEDs se ha ocultado. También se han ocultado las capas F.Courtyard y B.Courtyard para que quede todo más limpio
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I19-pcb.png)  
+
+Lo vemos en 3D:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I20-pcb-3D.png)  
 
 
