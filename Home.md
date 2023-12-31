@@ -453,4 +453,23 @@ Las referencias de los LEDs las movemos y rotamos para que queden mejor:
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I21-pcb-refs.png)  
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I22-pcb-refs-3D.png)  
 
+Cambiamos la posición de los LEDs en el 3D, para que su base toque con la placa. Seleccionamos cada uno de los leds y le damos a editar (tecla `E`). Cambiamos a la pestaña **3D Models** y le damos al botón de **meno** para bajar el LED hasta que se quede a ras de la placa
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I23-pcb-leds.png)  
+
+Repetimos con el otro LED. La placa nos queda así:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I24-pcb-leds.png)  
+
+### Rutado de la placa
+
+El último paso es tirar las pistas para unir los componentes
+
+Pinchamos en el icono **Route tracks** (Tecla `X`)  y unimos todos los pines. Usamos el grosor que viene por defecto
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I25-pcb-routed.png)   
+
+En el 3D se ven también las pistas:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I26-pcb-routed-3D.png)  
 
