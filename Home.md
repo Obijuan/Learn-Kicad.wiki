@@ -362,6 +362,16 @@ Ahora volvemos a pasar los test. En la ventana que aparece seguirá estándo el 
 
 ¡Ya tenemos nuestro circuito listo!
 
+### Arrancando el editor de PCBs
+
+Para crear el PCB abrimos la herramienta **PCB Editor**. Lo podemos hacer desde la ventana principal de kicad, pinchando en el fichero `01-led.kicad_pcb`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I08-pcb-ini.png)  
+
+Se nos abre la herramienta para crear PCBs
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I09-pcb-ini.png)  
+
 
 
 
