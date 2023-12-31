@@ -321,6 +321,16 @@ Este es el circuito resultante. He añadido otro GND para el conector de GND
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-30-I16-sch-circuit.png)  
 
+## Sábado, 31-Dic-2023
+
+### Comprobación del diseño
+
+Una vez que tenemos un primer diseño hecho, hay que comprobar que no tiene errores graves. Por ejemplo, hay que asegurarse de que no hay símbolos sin conectar. También que todos los símbolos tienen una referencia única... Esto lo hacemos pinchando en el icono de la parte superior **Perform electrical rule check**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I01-sch-ERC.png)  
+
+
+
 (TODO)
 - Colocar power-flag
 
