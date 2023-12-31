@@ -406,6 +406,25 @@ Y así se ve en 3D:
 
 Nos fijamos en el error que aparece: Es debido a que no hemos creado la base de la placa
 
+### Definiendo los bordes de la placa
+
+Los bordes de la placa se crean en la cada **Edge.cuts**. Primero seleccionamos esa capa. En la parte superior vemos cuál es la capa activa
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I15-pcb-edges.png)  
+
+Ahora Dibujamos el contorno (rectangular) de la placa. Pinchamos primero en el icono de añadir una línea
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I16-pcb-edges.png)  
+
+Si ahora lo vemos en 3D ya no nos sale el error anterior. La placa es exactamente esa:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I17-pcb-edges-3D.png)  
+
+### Situando los conectores en la cara inferior
+
+Seleccionamos uno de los conectores (por ejemplo el J2) y editamos sus propiedades con la tecla `E`. Desmarcamos el check del valor: no queremos que se vea. Así el PCB queda más limpio. En la parte inferior cambiamos el componente a la cara de atrás (Back)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I17-pcb-back.png)  
 
 
 
