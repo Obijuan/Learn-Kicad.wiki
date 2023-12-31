@@ -473,3 +473,11 @@ En el 3D se ven también las pistas:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I26-pcb-routed-3D.png)  
 
+### TODO
+* DRC Rules
+* Warning con el footprint del LED
+* Copia del footprint del LED en mi propio proyecto
+* Exportar la placa a Step con la extensión de Freecad...
+
+
+
