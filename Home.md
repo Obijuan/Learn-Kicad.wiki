@@ -512,8 +512,13 @@ Las letras en cobre tienen un tamaño de 10mils y las serigrafías de 5 mils
 
 ### Cambiando las pistas de tamaño
 
-En la nueva placa que estamos haciendo vamos a usar también un tamaño de 15mils para las pistas
+En la nueva placa que estamos haciendo vamos a usar también un tamaño de 15mils para las pistas normales y de 20mils para las de GND. Como son pocas pistas lo hacemos manualmente. Nos situamos sobre un segmento y apretar la tecla `U` para seleccionar la conexión completa (el nodo). Desde el menu de propiedades escribirmos el nuevo tamaño: **15 mils**
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I05-pcb-track.png)  
+
+Repetimos lo mismo para el nudo de GND. El PCB nos queda así:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I06-pcb.png)  
 
 ### TODO
 * DRC Rules
