@@ -473,6 +473,12 @@ En el 3D se ven también las pistas:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2023-12-31-I26-pcb-routed-3D.png)  
 
+## Martes, 2-Enero-2024
+
+### Comprobando tamaño de las pistas
+
+
+
 ### TODO
 * DRC Rules
 * Warning con el footprint del LED
