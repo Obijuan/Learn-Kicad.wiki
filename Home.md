@@ -581,6 +581,17 @@ Las zonas también aparecen en el renderizado 3D
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I15-zone-fill-3D.png)  
 
+### Cambio del modelo 3D
+
+Vamos a ver cómo cambiar el modelo 3D por otro diferente. En esta primera prueba usaremos una caja de color rojo. Además, voy a aprovechar para instalarme la última versión de freecad de development
+
+https://github.com/FreeCAD/FreeCAD-Bundle/releases/tag/weekly-builds
+
+Lo lanzo:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I16-Freecad.png)  
+
+
 
 ### TODO
 * Cambio del modelo 3D de un footprint...
