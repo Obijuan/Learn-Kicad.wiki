@@ -477,6 +477,42 @@ En el 3D se ven también las pistas:
 
 ### Comprobando tamaño de las pistas
 
+Vamos a comprobar el tamaño (anchura) de las pistas creadas. Nos situamos sobre una de las pistas y hacemos click con el botón izquierdo
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I01-pcb-track.png)  
+
+En la parte inferior vemos sus propiedades. En este ejemplo hemos pinchado sobre el nudo llamado NET-(D1-A). La anchura de la pista es de **0.254mm**, está situada sobre la cara superior (F.cu). El nodo pertenece a la clase **default** (Netclass)
+
+Si pinchamos en el icono **Mils** nos aparece la anchura en milésimas de pulgada (mils). En este caso el tamaño es de **10 mils**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I02-pcb-track.png)  
+
+También se pueden ver las propiedades con el botón derecho y la opción **properties** (o apretando la tecla `E`)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I03-pcb-track.png)  
+
+### Qué tamaño usar?
+
+Uno de los problemas a la hora de hacer PCBs es que no se sabe qué tamaño usar para los elementos. Una opción muy buena es ver otros diseños que ya se han fabricado.... Yo por ejemplo, voy a mirar una de las placas que hice hace muchísimo: ![La tarjeta Freeleds](http://www.iearobotics.com/wiki/index.php?title=Freeleds)!
+
+La versión inicial es del 2005...
+
+Abro el proyecto con el freecad y miramos la anchura de las pistas...
+
+He descubierto que una manera más rápida de ver el tamaño es abriendo el panel lateral apretando en el icono de propiedades y pinchando en cada una de las pistas
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I04-freeleds.png)  
+
+Hay dos tamaños de pistas:
+
+* Pistas normales: 15mils
+* Pista de GND: 25mils
+
+Las letras en cobre tienen un tamaño de 10mils y las serigrafías de 5 mils
+
+### Cambiando las pistas de tamaño
+
+En la nueva placa que estamos haciendo vamos a usar también un tamaño de 15mils para las pistas
 
 
 ### TODO
