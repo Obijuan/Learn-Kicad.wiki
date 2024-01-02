@@ -549,7 +549,37 @@ En nuestra placa seleccionamos el Footprint D1 y pinchamos en **Tools/Update Foo
 
 Ahora ya sí volvemos a pasar el DRC ya no salen los warnings...
 
-TODO
+### Colocando un plano de masa
+
+Vamos a poner un plano de masa en la cara superior. Para que sea más fácil verlo y editarlo, cambiamos el grid a **10 mils**:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I09-zone-fill.png)  
+
+Pinchamos en el icono de la derecha: **Add a fill zone**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I10-zone-fill.png)  
+
+Pinchamos en el primer punto del polígono a crear con la zona. En nuestro caso será la esquina superior izquierda de la placa (Bueno, no exactamente la esquina, sino 10mils a la derecha y 10mils abajo)  
+
+Se nos abre una ventana nueva para indicar a qué nodo pertenece la zona. Nosotros lo asignamos a **GND**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I11-zone-fill.png)  
+
+Ahora pinchamos en los otros 3 puntos del rectángulo para construir la zona. Cuando se cierra vemos el contorno con unas líneas rojas oblicuas
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I12-zone-fill.png)  
+
+Ahora activamos la visualización de las zonas pinchando en el icono **Show filled areas**. Luego pinchamos con el botón derecho en la esquina superior izquierda de la zona, y seleccionamos **zones/Draft Fill Selected zones**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I13-zone-fill.png)  
+
+El plano de masa aparece, de color rojo porque está en la cara frontal
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I14-zone-fill.png)  
+
+Las zonas también aparecen en el renderizado 3D
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I15-zone-fill-3D.png)  
 
 
 ### TODO
