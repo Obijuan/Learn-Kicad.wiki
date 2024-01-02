@@ -541,13 +541,19 @@ Y en el PCB nos aparecen dos marcadores, señalando a los Footprints que dan los
 
 Este error es debido a que hemos modificado la posición del componente 3D. Al compararse este footprint con el original de la biblioteca la herramienta detecta que ese cambio y nos lo notifica como Warning
 
-Esto lo podemos solucionar de dos maneras:
+Esto lo podemos solucionar como se indica en este post:
+
+https://www.alauda.ro/2023/03/kicad-7-0-footprint-does-not-match-copy-in-library/
+
+En nuestra placa seleccionamos el Footprint D1 y pinchamos en **Tools/Update Footprints from Library**. En la ventana que aparece pinchamos en la parte inferior en Update. Lo repetimos para D2
+
+Ahora ya sí volvemos a pasar el DRC ya no salen los warnings...
 
 TODO
 
 
 ### TODO
-* Copia del footprint del LED en mi propio proyecto
+* Cambio del modelo 3D de un footprint...
 * Exportar la placa a Step con la extensión de Freecad...
 
 
