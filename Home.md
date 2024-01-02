@@ -520,9 +520,33 @@ Repetimos lo mismo para el nudo de GND. El PCB nos queda así:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I06-pcb.png)  
 
+### DRC
+
+Vamos a ejecutar los test para comprobar si se cumplen todas las reclas de diseño (DRC: Design rule checker)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I07-DRC.png)  
+
+Nos han aparecido **dos warnings**:
+
+```
+Warning: Footprint 'LED_D3.0mm' does not match copy in library `LED_THT`. 
+  Footprint D1
+Warning: Footprint 'LED_D3.0mm' does not match copy in library `LED_THT`. 
+  Footprint D2
+```
+
+Y en el PCB nos aparecen dos marcadores, señalando a los Footprints que dan los Warnings:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I08-DRC.png)  
+
+Este error es debido a que hemos modificado la posición del componente 3D. Al compararse este footprint con el original de la biblioteca la herramienta detecta que ese cambio y nos lo notifica como Warning
+
+Esto lo podemos solucionar de dos maneras:
+
+TODO
+
+
 ### TODO
-* DRC Rules
-* Warning con el footprint del LED
 * Copia del footprint del LED en mi propio proyecto
 * Exportar la placa a Step con la extensión de Freecad...
 
