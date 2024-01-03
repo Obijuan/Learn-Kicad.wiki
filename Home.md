@@ -591,7 +591,52 @@ Lo lanzo:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-02-I16-Freecad.png)  
 
+## Miércoles, 3-Enero-2024
 
+### Cambio del modelo 3D
+
+Para entender bien cómo funciona la creación de componentes en Freecad y su paso a Kicad, voy a crear primero un componente muy sencillo: una esfera situada en el origen, y la voy a importar en kicad. Así me quedará claro dónde se mapea el origen de Freecad en Kicad
+
+La esfera tiene de radio 50mils (de hecho en Freecad se puede poner 50mils directamente y te lo convierte a mm)
+
+Esta es la esfera que he creado en Freecad:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I01-Freecad-esfera.png)  
+
+La seleccionamos para ver sus parámetros: El radio es de **1.27mm** (50mils)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I02-Freecad-esfera.png)  
+
+Ahora nos vamos a Kicad, seleccionamos el **footprint D1**, abrimos sus propiedades con `E`, nos vamos a la pestaña del 3D  
+Añadimos el fichero creado: `esfera-origen-50mils.step`. Desmarcamos el check del LED anterior para que no se visualice
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I02-kicad-esfera.png)  
+
+Y ahí nos aparece la esfera. Observamos que el **origen en Kicad está en el pin 1**. La orientación de los ejes de Freecad y Kicad coincide: El arco de la esfera está en dirección del **eje x** (rojo). El **eje y** es el verde y el **z** el azul
+
+### Diseñando una pata del LED
+
+Primero obtenemos las dimensiones de las patas del LED original. Utilizamos el Metro de Freecad. Primero se seleccionan los dos vértices y luego se aprieta en el icono del metro. Lo hacemos para las 3 medidas de la pata: longitud (z), anchura (x) y profundidad (y)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I03-Freecad-led.png)  
+
+Ya tenemos todos los datos para hacer nuestra propia pata y ponerla en el footprint para probar. Hay que hacer una caja de x=0.4mm, y=0.4mm y z=5.5mm
+
+Este es el diseño inicial en Freecad. Uso Partdesign y creo un sketch para la sección del pin, que es un cuadrado de 0.4mm. Luego lo extruyo una distancia de 5.5mm
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I04-Freecad-pin.png)  
+
+Se ha guardado en el fichero `pin-cuadrado-0.4mm-5.5mm.step`. Lo importamos en Kicad (y desmarcamos los anteriores)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I05-kicad-pin.png)  
+
+Ahí aparece nuestro pin!!!!
+
+### Pin paramétrico!
+
+Aprovechamos este diseño para practicar cosas de Freecad. Este pin está determinado por sólo 2 parámetro: El lado de la sección cuadrada y la longitud del pin: 0.4mm y 5.5mm... Bien.. vamos a meter esos valores en una hoja de cálculo que el diseño se realice a partir de esos números
+
+ 
 
 ### TODO
 * Cambio del modelo 3D de un footprint...
