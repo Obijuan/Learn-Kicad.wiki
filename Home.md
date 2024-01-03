@@ -648,6 +648,12 @@ Así es como queda en Kicad:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I07-kicad-pin.png)  
 
+### Colocar dos pines
+
+Vamos a colocar ahora 2 pines. Es decir, será un fichero .step que contenga sólo los 2 pines del LED. Estos pines tienen que seguir siendo paramétricos (claro). Y lo ideal es que sea un fichero nuevo que invoca a un componente de otro fichero... No sé cómo se hace en freecad, pero voy a aprovechar para aprender sobre los Links!
+
+Primero lo intentamos hacer todo en el mismo fichero
+
 
 
 
