@@ -652,9 +652,21 @@ Así es como queda en Kicad:
 
 Vamos a colocar ahora 2 pines. Es decir, será un fichero .step que contenga sólo los 2 pines del LED. Estos pines tienen que seguir siendo paramétricos (claro). Y lo ideal es que sea un fichero nuevo que invoca a un componente de otro fichero... No sé cómo se hace en freecad, pero voy a aprovechar para aprender sobre los Links!
 
-Primero lo intentamos hacer todo en el mismo fichero
+Primero lo intentamos hacer todo en el mismo fichero. Este es el diseño en Freecad. He añadido un array de 2x1 al cuerpo **Pin-master**
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I08-Freecad-pinx2.png)  
 
+Marcamos el Array y lo exportamos al fichero `dos-pines-0.4x5.5mm-paso-2.254mm.step`. Lo importamos en el Kicad:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I08-kicad-pinx2.png)  
+
+¡FUNCIONA! Genial!!
+
+### Freecad: Linkando objetos desde ficheros externos
+
+Voy a aprender cómo linkar objetos situados en ficheros externos. Es algo que no he hecho nunca en Freecad... vamos al lío!
+
+Voy a crear el fichero `cubo.FCStd` con un cubo... y luego el fichero main.FCStd que lo linke... y a ver qué pasa....
 
 
 ### TODO
