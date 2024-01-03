@@ -644,6 +644,8 @@ La extrusión la hago hacia en el sentido negativo de z (hacia abajo). Así es c
 
 He creado la hoja de cálculo llamamda `Dimensions`. En ella he creado los alias `width`, `len`, `off_x`, `off_y`, `off_z`. Desde el boceto de la sección accedo a la anchura del pin: `<<Dimensions>>.width`. En la extrusión accedo a `<<Dimensions>>.len`  y en el cuerpo Pin-Master, en placement/position se accede a los diferentes offsets (`<<Dimensions>>.off_x`)
 
+Así es como queda en Kicad:
+
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I07-kicad-pin.png)  
 
 
