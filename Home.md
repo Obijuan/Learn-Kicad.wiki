@@ -636,7 +636,15 @@ Ahí aparece nuestro pin!!!!
 
 Aprovechamos este diseño para practicar cosas de Freecad. Este pin está determinado por sólo 2 parámetro: El lado de la sección cuadrada y la longitud del pin: 0.4mm y 5.5mm... Bien.. vamos a meter esos valores en una hoja de cálculo que el diseño se realice a partir de esos números
 
- 
+También voy a añadir los offset para poder mover el pin con respecto al origen. ESto es útil sobre todo para el offset-z porque así se puede poner el pin más alto o más bajo
+
+La extrusión la hago hacia en el sentido negativo de z (hacia abajo). Así es como queda:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-03-I06-freecad-pin.png)  
+
+He creado la hoja de cálculo llamamda `Dimensions`. En ella he creado los alias `width`, `len`, `off_x`, `off_y`, `off_z`. Desde el boceto de la sección accedo a la anchura del pin: `<<Dimensions>>.width`. En la extrusión accedo a `<<Dimensions>>.len`  y en el cuerpo Pin-Master, en placement/position se accede a los diferentes offsets (`<<Dimensions>>.off_x`)
+
+
 
 ### TODO
 * Cambio del modelo 3D de un footprint...
