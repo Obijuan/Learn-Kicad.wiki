@@ -786,6 +786,24 @@ Listo! Ya los tenemos! Ahora voy a actualizar los footprints de la placa con los
 
 ### Cambiando los Footprints a los nuevos
 
+Cambiamos primero el footprint del LED. Abrimos las propiedades (Tecla `E`) y pinchamos en el botón **Change Footprint**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I21-change-footprint.png)  
+
+Marcamos la opción **Change Footprints with library id:** y luego en el botón de libraría para buscar el footprint que va a sustituir al actual, que será justo es de nuestra nueva librería
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I22-change-footprint.png)  
+
+Seleccionamos el nuevo Footprint
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I23-change-footprint.png)  
+
+Nos aparece el nombre del footprint seleccionado. Pulsamos en Change y luego Close
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I24-change-footprint.png)  
+
+Hacemos lo mismo con los conectores... ¡Y ya lo tenemos!. Si ahora pasamos el DRC... no saldrá ningún warning porque los componentes se toman de la nueva biblioteca (y los 3Ds están actualizados)  
+
 
 
 ### TODO
