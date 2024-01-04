@@ -708,6 +708,10 @@ Y ahí queda el renderizado de la placa por el momento:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I06-kicad-board-ap-led2.png)  
 
+### Limpiando los directorios
+
+Voy a aprovechar ahora que hay una primera versión de la placa lista para hacer limpieza de los directorios.. Listo!!
+
 ### Modelando las soldaduras
 
 Para que el modelo quede más realista, voy a incluir las soldaduras... Primero hay que modelarlas en freecad, de forma paramétrica, y luego se incluyen en Kicad
