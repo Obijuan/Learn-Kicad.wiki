@@ -670,7 +670,47 @@ Voy a crear el fichero `cubo.FCStd` con un cubo... y luego el fichero `cubo-test
 
 He estado viendo vídeos... y efectivamente, la idea de link es para tener diseños en ficheros separados y luego usarlos en otros ficheros... justo lo que yo quiero.. lo he comprobado con el cubo... y va bien... así que directamente lo voy a usar con los dos pines...
 
+## Jueves, 4-Enero-2024
+
 ### Dos pines
+
+Este es el nuevo diseño de los dos pines:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I01-Freecad-dos-pines.png)  
+
+El fichero `test-dos-pines.FCStd` contiene a los dos pines, que se han agrupado usando el contenedor **part**. Cada pin es un **enlace** al objeto **pin-master** que se encuentra en el fichero `pin-cuadrado-generico`. Estos enlaces se han desplazado para colocarlos en su posición
+
+El objeto **dos-pines** es el que se exporta a Step y se añade en el Kicad. El resultado es el mismo que en el ejemplo anterior
+
+### Diseño de la cabeza del LED
+
+Ya puestos, vamos a modelar la cabeza del LED, en el fichero `led-head-generic.FCStd`. Está hecho parametrizado, con sus valores en la hoja de cálculo. La cabeza se ha diseñado centrada en el origen, para que sea más fácil
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I02-Freecad-led-head.png)  
+
+Si este componente lo exportamos a STEP y lo añadimos a Kicad nos aparece centrado en el pin 1
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I03-kicad-led-head.png)  
+
+### Diseño del LED de 3mm
+
+Ahora que tenemos todas las partes en ficheros separados, vamos a crear el diseño del LED de 3mm en el fichero `LED-rojo-3mm.FCStd`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I04-Freecad-led.png)  
+
+Simplemente se colocan enlaces a los componentes creados en otros ficheros: la cabeza del led y dos pines cuadrados. Se aplican los correspondientes offsets a las partes y listo. La cabeza está desplazada un offset de 1.27mm en el eje x. Y la pata derecha 100mils también en el eje x
+
+Así queda en Kicad:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I05-kicad-led.png)  
+
+Y ahí queda el renderizado de la placa por el momento:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I06-kicad-board-ap-led2.png)  
+
+### Modelando las soldaduras
+
+Para que el modelo quede más realista, voy a incluir las soldaduras... Primero hay que modelarlas en freecad, de forma paramétrica, y luego se incluyen en Kicad
 
 ### TODO
 * Cambio del modelo 3D de un footprint...
