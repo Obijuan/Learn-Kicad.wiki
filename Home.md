@@ -808,7 +808,7 @@ Lo último que queda es actualizar el esquemático con las nuevas asignaciones d
 
 ### Modelo 3D de la placa en Freecad
 
-
+Para obtener el modelo 3D de la placa en Freecad, y poder así, por ejemplo, exportarla a STEP, utilizaremos la extensión de Freecad: [KicadStepUp](https://wiki.freecad.org/KicadStepUp_Workbench)  
 
 ### TODO
 * Exportar la placa a Step con la extensión de Freecad...
