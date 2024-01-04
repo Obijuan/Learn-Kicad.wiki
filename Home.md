@@ -770,6 +770,23 @@ Abrimos la pestaña **Project Specific Libraries**. Ahí aparece nuestra bibliot
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I17-library-footprint-editor.png)  
 
+Ahora en la parte inferior del editor de PCB aparece la nueva librería `Library` y el nuevo nombre del componente `LED_THT__LED_D3.0mm`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I18-library-footprint-editor.png)  
+
+Miramos las bibliotecas de footprints, a ver si aparece el nuevo. Pinchamos en **View/Footprint Library Browser**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I19-library-browser.png)  
+
+Vamos a meter el otro footprint en la biblioteca...
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I20-project-manager.png)  
+
+Listo! Ya los tenemos! Ahora voy a actualizar los footprints de la placa con los originales... Listo! Se hace desde el PCB Editor con la opción **Tools/Update Footprint from Library**
+
+### Cambiando los Footprints a los nuevos
+
+
 
 ### TODO
 * Cambio del modelo 3D de un footprint...
