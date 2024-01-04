@@ -804,10 +804,9 @@ Nos aparece el nombre del footprint seleccionado. Pulsamos en Change y luego Clo
 
 Hacemos lo mismo con los conectores... ¡Y ya lo tenemos!. Si ahora pasamos el DRC... no saldrá ningún warning porque los componentes se toman de la nueva biblioteca (y los 3Ds están actualizados)  
 
-
+Lo último que queda es actualizar el esquemático con las nuevas asignaciones de footprints. Esto lo hacemos dando a la opción **Tools/Update Schematic from PCB**
 
 ### TODO
-* Cambio del modelo 3D de un footprint...
 * Exportar la placa a Step con la extensión de Freecad...
 * Modelo de soldadura paramétrico
 
