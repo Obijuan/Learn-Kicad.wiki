@@ -734,6 +734,42 @@ También he aprovechado que el led es paramétrico para acortar las patas. Así 
 
 Normalmente los footprints se modifican. En nuestro caso los hemos modificado para añadir otros modelos 3D. También nos puede interesar cambiar las serigrafías. Por ello hay que tenerlos en nuestra propia biblioteca local... ¿Cómo se hace?... voy a investigarlo
 
+Comienzo por el LED. Voy a meterlo en una biblioteca local. Seleccionamos el footprint y abrimos sus propiedades (Tecla `E`). Vamos a la pestaña General y luego pinchamos en **Edit Footprints...***
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I12-library.png)  
+
+Se nos abre el led en el editor de footprints
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I13-library-footprint-editor.png)  
+
+Le damos a **File/Save As** y se nos abre una ventana nueva. Pinchamos en **New Library...**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I14-library-footprint-editor-save-as.png)  
+
+Seleccionamos la opción **Project** y le damos al OK. Queremos que sea una librería de nuestro proyecto, y no una global
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I15-library-footprint-editor-project.png)  
+
+La nueva biblioteca la metemos en el directorio principal del proyecto, y la vamos a llamar `Library.pretty` que es el nombre por defecto. Esto es la librería, pero lo que se crea es una carpeta con ese nombre, y dentro se guardan los footprint de esa librería
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I15-library-footprint-editor-project.png)  
+
+Ahora le ponemos nombre al footprint. Dejo el mismo, pero le pongo el prefijo `LED_THT__` para indicar que es un footprint de la librería LED_THT. Pulsamos SAVE
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I15-library-footprint-editor-name.png)  
+
+En la carpeta del proyecto `01-led` aparece la nueva carpeta `Library.pretty`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I15-library-footprint-editor-folder.png)  
+
+Desde el Editor de footprints vamos a comprobar las librerías. Pinchamos en **Preferences/Manage Footprint Libraries...**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I16-library-footprint-editor.png)  
+
+Abrimos la pestaña **Project Specific Libraries**. Ahí aparece nuestra biblioteca. Aprovechamos y ponemos una descripción. Pinchamos en OK
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I17-library-footprint-editor.png)  
+
 
 ### TODO
 * Cambio del modelo 3D de un footprint...
