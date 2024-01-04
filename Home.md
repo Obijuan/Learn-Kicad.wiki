@@ -806,6 +806,10 @@ Hacemos lo mismo con los conectores... ¡Y ya lo tenemos!. Si ahora pasamos el D
 
 Lo último que queda es actualizar el esquemático con las nuevas asignaciones de footprints. Esto lo hacemos dando a la opción **Tools/Update Schematic from PCB**
 
+### Modelo 3D de la placa en Freecad
+
+
+
 ### TODO
 * Exportar la placa a Step con la extensión de Freecad...
 * Modelo de soldadura paramétrico
