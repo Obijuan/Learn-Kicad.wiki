@@ -730,6 +730,9 @@ También he aprovechado que el led es paramétrico para acortar las patas. Así 
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I10-kicad-solder-back.png)  
 
+### Biblioteca local de footprints
+
+Normalmente los footprints se modifican. En nuestro caso los hemos modificado para añadir otros modelos 3D. También nos puede interesar cambiar las serigrafías. Por ello hay que tenerlos en nuestra propia biblioteca local... ¿Cómo se hace?... voy a investigarlo
 
 
 ### TODO
