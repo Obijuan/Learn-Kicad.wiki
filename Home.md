@@ -719,6 +719,6 @@ Para que el modelo quede más realista, voy a incluir las soldaduras... Primero 
 ### TODO
 * Cambio del modelo 3D de un footprint...
 * Exportar la placa a Step con la extensión de Freecad...
-
+* Modelo de soldadura paramétrico
 
 
