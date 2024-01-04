@@ -810,8 +810,31 @@ Lo último que queda es actualizar el esquemático con las nuevas asignaciones d
 
 Para obtener el modelo 3D de la placa en Freecad, y poder así, por ejemplo, exportarla a STEP, utilizaremos la extensión de Freecad: [KicadStepUp](https://wiki.freecad.org/KicadStepUp_Workbench)  
 
+Abrimos Freecad y vamos a la opción **Tools/Addon Manager**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I25-kicadStep-up.png)  
+
+Buscamos por Kicad. Aparece la extensión **Kicad StepUp Workbench**. Pinchamos en ella
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I26-kicadStep-up.png)  
+
+Aparece información sobre la extensión. Pinchamos en **Install** y luego en OK
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I27-kicadStep-up.png)  
+
+Comienza la instalación (No hay barra de progreso). Cuando está terminado aparecerá este mensaje:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I28-kicadStep-up-ok.png)  
+
+La versión instalada es la **10.22.8**. Es necesario re-iniciar Freecad para completar la instalación
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I28-kicadStep-inicio.png)  
+
+Ya lo tenemos instalado! Para usarlo recomienda ver la [cheat-sheet](https://github.com/easyw/kicadStepUpMod/blob/master/demo/kicadStepUp-cheat-sheet.pdf)  
+
+
+
 ### TODO
-* Exportar la placa a Step con la extensión de Freecad...
 * Modelo de soldadura paramétrico
 
 
