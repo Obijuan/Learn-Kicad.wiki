@@ -716,6 +716,22 @@ Voy a aprovechar ahora que hay una primera versión de la placa lista para hacer
 
 Para que el modelo quede más realista, voy a incluir las soldaduras... Primero hay que modelarlas en freecad, de forma paramétrica, y luego se incluyen en Kicad
 
+Este es el diseño 3D:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I10-Freecad-solder.png)  
+
+Y así es como queda la parte superior de la placa, una vez añadidas las soldaduras en Kicad:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I10-kicad-solder-front.png)  
+
+Lo he añadido manualmente... una mejor solución es añadirlo al propio footprint. Pero para ello es necesario aprender cómo tener mis propias bibliotecas de componentes modificados
+
+También he aprovechado que el led es paramétrico para acortar las patas. Así queda la parte trasera del PCB:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I10-kicad-solder-back.png)  
+
+
+
 ### TODO
 * Cambio del modelo 3D de un footprint...
 * Exportar la placa a Step con la extensión de Freecad...
