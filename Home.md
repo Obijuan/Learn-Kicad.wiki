@@ -830,7 +830,7 @@ La versión instalada es la **10.22.8**. Es necesario re-iniciar Freecad para co
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-04-I28-kicadStep-inicio.png)  
 
-Ya lo tenemos instalado! Para usarlo recomienda ver la [cheat-sheet](https://github.com/easyw/kicadStepUpMod/blob/master/demo/kicadStepUp-cheat-sheet.pdf)  
+Ya lo tenemos instalado! Para usarlo recomiendan ver la [cheat-sheet](https://github.com/easyw/kicadStepUpMod/blob/master/demo/kicadStepUp-cheat-sheet.pdf)  
 
 
 
