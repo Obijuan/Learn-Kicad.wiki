@@ -832,6 +832,32 @@ La versión instalada es la **10.22.8**. Es necesario re-iniciar Freecad para co
 
 Ya lo tenemos instalado! Para usarlo recomiendan ver la [cheat-sheet](https://github.com/easyw/kicadStepUpMod/blob/master/demo/kicadStepUp-cheat-sheet.pdf)  
 
+## Viernes, 5-Enero-2024
+
+### Configuración KicadStep-up
+
+El KicadStep-Up se configura en las **preferencias**. El path donde se guardan los modelos 3D es este: '/usr/share/kicad/3dmodels/'. Lo he obtenido desde el project manager en la opción **Preferences/Configure Paths**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I01-kicadStep-preferences.png)  
+
+### Carga de la placa en KicadStep-up
+
+Para cargar la placa en Freecad pinchamos en el icono indicado: **load board** y seleccionamos el fichero `01-led.kicad_pcb`
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I01-kicadStep-load-board.png)  
+
+Aparece este Warning, indicando que no hemos establecido un origen en Kicad. De momento lo ignoramos y pinchamos en OK
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I02-kicadStep-load-board-warning.png)  
+
+Se abre la placa. Está perfecta, aunque sin las pistas y las serigrafías
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I03-kicadStep-board.png)  
+
+El origen está muy lejos:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I03-kicadStep-board-origen.png)  
+
 
 
 ### TODO
