@@ -858,6 +858,15 @@ El origen está muy lejos:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I03-kicadStep-board-origen.png)  
 
+### Estableciendo origen en kicad
+
+El origen del grid se establece con la opción **Place Grid Origin**. Y se muestra una 'X' blanca. Además, aprovechamos para establecer el origen de taladros y componentes. Se muestra con el símbolo '+' dentro de un círculo, en rojo
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I04-kicad-origin.png)  
+
+Ahora importamos la placa de Freecad. El origen ya ha cambiado
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I05-kicadStep-board.png)  
 
 
 ### TODO
