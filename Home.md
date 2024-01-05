@@ -884,8 +884,17 @@ Pinchamos en el icono **Add Silks from dxf** y añadimos la serigrafía superior
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I07-kicadStepup-board.png)  
 
+### Conexión a la Alhambra-II
+
+En Freecad he importado el 3D de la Alhambra-II y la placa de los LEDs. Así es como queda
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I09-twitter-Alhambra-II-led.png)  
+
 
 ### TODO
+* Serigrafía: Poner logo de Open Hardware
+* Serigrafías finales
+* Generar los gerbers!!
 * Modelo de soldadura paramétrico
 
 
