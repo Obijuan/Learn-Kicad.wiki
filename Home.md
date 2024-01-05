@@ -868,6 +868,9 @@ Ahora importamos la placa de Freecad. El origen ya ha cambiado
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I05-kicadStep-board.png)  
 
+Pinchando en el icono **Add tracks** se añaden las pistas y las zonas de cobre
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I06-kicadStep-board-tracks.png)  
 
 ### TODO
 * Modelo de soldadura paramétrico
