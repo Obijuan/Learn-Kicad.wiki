@@ -868,9 +868,22 @@ Ahora importamos la placa de Freecad. El origen ya ha cambiado
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I05-kicadStep-board.png)  
 
+### Añadiendo las pistas
+
 Pinchando en el icono **Add tracks** se añaden las pistas y las zonas de cobre
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I06-kicadStep-board-tracks.png)  
+
+### Añadiendo las serigrafías
+
+Añadir las serigrafías es un poco más complicado. Primero hay que generar los ficheros DXF. En Kicad PCB nos vamos a la opción **File/Plot**. Seleccionamos las capas **F.Silkscreen** y **B.Silkscreen**. También **ES MUY IMPORTANTE** cambiar las unidades a **Milimetros**. Por último pinchamos en **PLOT**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I07-kicad-plot.png)  
+
+Pinchamos en el icono **Add Silks from dxf** y añadimos la serigrafía superior e inferior. Este es el resultado:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I07-kicadStepup-board.png)  
+
 
 ### TODO
 * Modelo de soldadura paramétrico
