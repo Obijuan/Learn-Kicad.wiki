@@ -892,9 +892,12 @@ En Freecad he importado el 3D de la Alhambra-II y la placa de los LEDs. Así es 
 
 
 ### TODO
+* Meter componentes 3D en carpeta 3Dshapes dentro del proyecto
+* Modificar footprints con los nuevos paths
+* Modelo de soldadura paramétrico
 * Serigrafía: Poner logo de Open Hardware
 * Serigrafías finales
 * Generar los gerbers!!
-* Modelo de soldadura paramétrico
+
 
 
