@@ -890,14 +890,16 @@ En Freecad he importado el 3D de la Alhambra-II y la placa de los LEDs. Así es 
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-05-I09-twitter-Alhambra-II-led.png)  
 
+## Lunes, 8-Enero-2024
+
+Voy a hacer un poco de reorganización. Creo la carpeta Libreria.3DShapes para meter ahí los diseños 3D de mis biblioteclas
+OK, listo! También he añadido el footprint con el logo de openhardware
 
 ### TODO
-* Meter componentes 3D en carpeta 3Dshapes dentro del proyecto
-* Modificar footprints con los nuevos paths
-* Modelo de soldadura paramétrico
-* Serigrafía: Poner logo de Open Hardware
-* Serigrafías finales
-* Generar los gerbers!!
+* Placa de 2 LEDs
+  * Modelo de soldadura paramétrico
+  * Generar los gerbers!!
+  * modificar LED para meterlo en un único archivo
 
 
 
