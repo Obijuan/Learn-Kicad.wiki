@@ -898,8 +898,8 @@ OK, listo! También he añadido el footprint con el logo de openhardware
 He creado también la serigrafía final
 
 ### TODO
-* Placa de 2 LEDs
-  * Modelo de soldadura paramétrico
+* Actualizar modelo 3D
+* Comenzar la AP-LED8-THT
 
 
 
