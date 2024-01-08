@@ -900,7 +900,7 @@ He creado también la serigrafía final
 ### TODO
 * Placa de 2 LEDs
   * Modelo de soldadura paramétrico
-  * modificar LED para meterlo en un único archivo
+
 
 
 
