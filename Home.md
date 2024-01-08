@@ -899,6 +899,8 @@ He creado también la serigrafía final
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-08-I01-Alhambra-II-led.png)  
 
+Ya lo tengo todo listo para empezar la placa AP-LED8-THT que es la que se mandará a fabricar a pcbway... y aprovecharé para documentar el proceso
+
 ### TODO
 * Comenzar la AP-LED8-THT
 
