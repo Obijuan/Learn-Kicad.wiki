@@ -897,8 +897,9 @@ OK, listo! También he añadido el footprint con el logo de openhardware
 
 He creado también la serigrafía final
 
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-08-I01-Alhambra-II-led.png)  
+
 ### TODO
-* Actualizar modelo 3D
 * Comenzar la AP-LED8-THT
 
 
