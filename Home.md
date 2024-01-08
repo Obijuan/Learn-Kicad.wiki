@@ -895,10 +895,11 @@ En Freecad he importado el 3D de la Alhambra-II y la placa de los LEDs. Así es 
 Voy a hacer un poco de reorganización. Creo la carpeta Libreria.3DShapes para meter ahí los diseños 3D de mis biblioteclas
 OK, listo! También he añadido el footprint con el logo de openhardware
 
+He creado también la serigrafía final
+
 ### TODO
 * Placa de 2 LEDs
   * Modelo de soldadura paramétrico
-  * Generar los gerbers!!
   * modificar LED para meterlo en un único archivo
 
 
