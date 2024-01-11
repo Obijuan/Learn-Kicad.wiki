@@ -928,6 +928,10 @@ https://application.oshwa.org/apply
 
 En principio se rellena un formulario y listo!!!!  Joder... lo voy a hacer...
 
+Ya tengo un esquemático y PCB iniciales:
+
+https://github.com/FPGAwars/AP-LED8-THT
+
 
 
 
