@@ -901,6 +901,36 @@ He creado también la serigrafía final
 
 Ya lo tengo todo listo para empezar la placa AP-LED8-THT que es la que se mandará a fabricar a pcbway... y aprovecharé para documentar el proceso
 
+## Jueves, 11-Enero-2024
+
+### AP-LED8-THT
+
+Voy a comenzar a diseñar la placa AP-LED8-THT que incorpora 8 LEDs through-hole. Tengo pensado fabricarla en pcbway...
+Una de las cosas que quiero hacer es certificarla como OPEN HARDWARE...
+
+https://certification.oshwa.org/
+
+Lo interesante es que hay muchas cosas certificadas ya... Por ejemplo la placa 0.95" OLED PMOD:
+
+https://certification.oshwa.org/se000004.html
+
+Su github es este:
+
+https://github.com/arturo182/pmod_rgb_oled_0.95in
+
+La licencia que tiene es CERN Open Hardware Licence v1.2. Así que pondré esa misma en la AP-LED8
+
+No tengo claro el proceso de certificación, pero no creo que sea complicado
+
+
+
+
+
+
+AP-LED8-THT
+
+
+
 ### TODO
 * Comenzar la AP-LED8-THT
 
