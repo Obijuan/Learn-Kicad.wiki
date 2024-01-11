@@ -922,17 +922,14 @@ La licencia que tiene es CERN Open Hardware Licence v1.2. Así que pondré esa m
 
 No tengo claro el proceso de certificación, pero no creo que sea complicado
 
+Las instrucciones para certificar están aquí:
+
+https://application.oshwa.org/apply
+
+En principio se rellena un formulario y listo!!!!  Joder... lo voy a hacer...
 
 
 
-
-
-AP-LED8-THT
-
-
-
-### TODO
-* Comenzar la AP-LED8-THT
 
 
 
