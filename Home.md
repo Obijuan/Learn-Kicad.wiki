@@ -952,4 +952,13 @@ Se puede usar una vez que la placa esté certificada...
 
 Listo! Ya he enviado la solicitud de certificación... dicen que responden en menos de 2 semanas...
 
+Para el tema del bom, hay un plugint cojonudo de Kicad: InteractiveHTMLBOM
+
+https://github.com/openscopeproject/InteractiveHtmlBom
+
+Lo instalo usando el Plugin Content Manager de Kidad (accesible de la ventana principal de proyecto)
+
+Aparece un icono nuevo en el PCB editor.... Listo! Basta con pincharlo, se genera el BOM interactivo y aparece en el navegador... ACOJONANTE! Fácil y muy muy sencillo!!!!!
+
+
 
