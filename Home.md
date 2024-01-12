@@ -950,6 +950,6 @@ https://certification.oshwa.org/mark-usage.html
 
 Se puede usar una vez que la placa esté certificada...
 
-
+Listo! Ya he enviado la solicitud de certificación... dicen que responden en menos de 2 semanas...
 
 
