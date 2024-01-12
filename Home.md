@@ -932,8 +932,23 @@ Ya tengo un esquemático y PCB iniciales:
 
 https://github.com/FPGAwars/AP-LED8-THT
 
+## Viernes, 12-Enero-2024
 
+### AP-LED8-THT
 
+Ya tengo una primera versión casi lista... para completar las serigrafías tengo que ver el tema de la certificación... Me voy a basar en la placa pmod-rgb, con certificación se000004
+
+https://certification.oshwa.org/se000004.html
+
+Las marcas de certificación están en este repositorio:
+
+https://github.com/oshwa/certification-mark/tree/master
+
+En esta web se indica cómo es el logo:
+
+https://certification.oshwa.org/mark-usage.html
+
+Se puede usar una vez que la placa esté certificada...
 
 
 
