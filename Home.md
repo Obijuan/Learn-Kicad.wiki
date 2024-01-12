@@ -962,4 +962,8 @@ Aparece un icono nuevo en el PCB editor.... Listo! Basta con pincharlo, se gener
 
 Ya tengo generados también los 3D iniciales de prueba. He actualizado la documentación inicial de la placa en el repositorio, para que pase la certificación
 
+Lo último certificado por oshwa está aquí: https://certification.oshwa.org/list.html
+
+El último certificado se ha dado el 21-dic-2023...
+
 
