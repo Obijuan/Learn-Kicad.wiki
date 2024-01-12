@@ -960,5 +960,6 @@ Lo instalo usando el Plugin Content Manager de Kidad (accesible de la ventana pr
 
 Aparece un icono nuevo en el PCB editor.... Listo! Basta con pincharlo, se genera el BOM interactivo y aparece en el navegador... ACOJONANTE! Fácil y muy muy sencillo!!!!!
 
+Ya tengo generados también los 3D iniciales de prueba. He actualizado la documentación inicial de la placa en el repositorio, para que pase la certificación
 
 
