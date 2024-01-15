@@ -966,4 +966,10 @@ Lo último certificado por oshwa está aquí: https://certification.oshwa.org/li
 
 El último certificado se ha dado el 21-dic-2023...
 
+## Viernes, 15-Enero-2024
+
+Ya está añadido el plano de masa y actualizados los 3Ds. La placa ya se podría preparar para fabricar, pero voy a esperar a tener una respuesta de la certificación.... todavía sin noticias...
+
+Si ordenamos la lista de placas certificadas por fechas, la última certificada es la `6800 Single Board Computer` (CA000039), con Fecha 21-Dic-2023... Ya estamos a 15-Enero-2024 y no han aparecido placas nuevas...
+
 
