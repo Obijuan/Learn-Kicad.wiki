@@ -1002,5 +1002,17 @@ Una vez termina el proceso, podemos ver el nuevo icono de PCBWAY en el PCB edito
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-pcbway-plugin-2.png)  
 
+Ahora pinchamos en el icono de PCBWAY. Se abre el navegador en la página de PCBWAY y se suben automáticamente los gerbers y extrae la información de la placa!!!! wow!!!
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-pcbway-plugin-2.png)  
+
+Por defecto aparece una cantidad de 5 unidades...  Lo he cambiado a 20. El precio total que sale es de unos $40... Pincho en **Save to cart**
+
+Y luego pincho en **agree**. Lo siguiente es crearse la cuenta... Listo!!
+
+Ya he hecho el pago: unos 50€ aprox (por paypal). ¡¡ya está todo listo!! Parece que todo ha ido muy bien. Ha sido muy muy fácil. Ahora a esperar... Según ponen la fabricación se termina el 21 de Enero y luego lo envían por avión por lo que llegará el 24 ó 25 de Enero
+
+
+
 
 
