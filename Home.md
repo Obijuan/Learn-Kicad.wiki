@@ -978,6 +978,8 @@ Ayer recibí el mejor regalo de cumpleaños: ¡ya está la certificación!
 
 https://certification.oshwa.org/es000043.html
 
+Estos son los SVGs originales, con fondo blanco
+
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-certification-mark-ES000043-stacked.svg)  
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-certification-mark-ES000043-wide.svg)  
