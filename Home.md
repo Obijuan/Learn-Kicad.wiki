@@ -987,3 +987,20 @@ Estos son los SVGs originales, con fondo blanco
 Ahora hay que añadir la serigrafía a la placa AP-LED8-THT. En la OSHWA tienen este repo: https://github.com/oshwa/certification-mark
 
 Listo! Ya lo tengo hecho. Me modificado la documentación del Readme, con las nuevas imágenes
+
+### Fabricación
+
+Llegó el momento de la fabricación. He visto que existe un plugin para Kicad hecho por PCBway:
+
+https://www.pcbway.com/blog/News/PCBWay_Plug_In_for_KiCad_3ea6219c.html
+
+Arrancamos el **Pluging and content manager**. Primero buscamos `PCBWAY`. Luego pinchamos en el plugin. En la derecha nos aparece más información de este plugin. Por último pinchamos en **Install**
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-pcbway-plugin-1.png)  
+
+Una vez termina el proceso, podemos ver el nuevo icono de PCBWAY en el PCB editor:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-pcbway-plugin-2.png)  
+
+
+
