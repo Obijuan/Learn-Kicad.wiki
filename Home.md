@@ -984,3 +984,6 @@ Estos son los SVGs originales, con fondo blanco
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-certification-mark-ES000043-wide.svg)  
 
+Ahora hay que añadir la serigrafía a la placa AP-LED8-THT. En la OSHWA tienen este repo: https://github.com/oshwa/certification-mark
+
+Listo! Ya lo tengo hecho. Me modificado la documentación del Readme, con las nuevas imágenes
