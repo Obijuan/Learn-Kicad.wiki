@@ -1012,7 +1012,7 @@ Y luego pincho en **agree**. Lo siguiente es crearse la cuenta... Listo!!
 
 Ya he hecho el pago: unos 50€ aprox (por paypal). ¡¡ya está todo listo!! Parece que todo ha ido muy bien. Ha sido muy muy fácil. Ahora a esperar... Según ponen la fabricación se termina el 21 de Enero y luego lo envían por avión por lo que llegará el 24 ó 25 de Enero
 
+Este es el estado al día de hoy:
 
-
-
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-pcbway-status.png)  
 
