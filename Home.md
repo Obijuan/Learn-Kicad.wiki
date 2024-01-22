@@ -1032,6 +1032,8 @@ Tras la fabricación ha empezado el Envío. Lo pedí por DHL. En PCBWay te ponen
 
 Fecha estimada de entrega el Jueves 25 de Enero... aunque no creo que llegue antes del viernes 26 (ojalá). Al final siempre hay retrasos...
 
- 
+¡Ya va por Hong Kong!
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-22-ap-led8-tht-delivery-10.png)   
 
 
