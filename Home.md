@@ -1016,3 +1016,22 @@ Este es el estado al día de hoy:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-19-pcbway-status.png)  
 
+## Lunes, 22-Enero-2024
+
+### Fabricación
+
+La fabricación ya está terminada! Estamos al 100%!!
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-22-ap-led8-tht-pcbway-perc-100.png)  
+
+### Envío de la placa
+
+Tras la fabricación ha empezado el Envío. Lo pedí por DHL. En PCBWay te ponen el enlace para que realizar el seguimiento de DHL. Estado actual es que ya ha salido de la ciudad de ShenZhen (pero de moento sigue en china)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-22-ap-led8-tht-delivery-03.png)  
+
+Fecha estimada de entrega el Jueves 25 de Enero... aunque no creo que llegue antes del viernes 26 (ojalá). Al final siempre hay retrasos...
+
+ 
+
+
