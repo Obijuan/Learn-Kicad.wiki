@@ -1036,4 +1036,16 @@ Fecha estimada de entrega el Jueves 25 de Enero... aunque no creo que llegue ant
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-22-ap-led8-tht-delivery-10.png)   
 
+## Jueves, 25-Enero-2024
+
+### Envío de la placa
+
+¡Ya está en Madrid! ¡Y ha pasado la aduana!
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-ap-led8-tht-delivery-24.png)  
+
+La información de DHL también está disponible en español:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-ap-led8-tht-delivery-24-es.png)  
+
 
