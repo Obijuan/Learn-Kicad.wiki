@@ -1048,4 +1048,7 @@ La información de DHL también está disponible en español:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-ap-led8-tht-delivery-24-es.png)  
 
+¡¡Acaba de llegar el paquete!! (A las 13:20)
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-parcel.png)  
 
