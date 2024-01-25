@@ -1052,3 +1052,20 @@ La información de DHL también está disponible en español:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-parcel.png)  
 
+### Unboxing
+
+Dentro del paquete está esta caja:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-box.png)  
+
+Abrimos la caja. En el interior hay una bolsa de plástico envuelta en gomaespuma blanca de embalaje
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-box-open.png)  
+
+Lo sacamos todo de la caja:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-3-box-contents.png)  
+
+Detalles de la bolsa. ¡Dentro están los PCBs! 
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-4-bag.png)  
