@@ -1074,4 +1074,8 @@ Abrimos la bolsa... aparece otro paquetito:
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-5-pcbs-envueltos.png)  
 
+Y ya por fin... lo abrimos y ¡¡tachán!!!!! LOS PCBS!!!! oooohhhhhhh qué bonitos!!!!
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-6-pcbs-abiertos.png)  
+
 
