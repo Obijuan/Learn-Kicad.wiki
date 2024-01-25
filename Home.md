@@ -1069,3 +1069,9 @@ Lo sacamos todo de la caja:
 Detalles de la bolsa. ¡Dentro están los PCBs! 
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-4-bag.png)  
+
+Abrimos la bolsa... aparece otro paquetito:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-5-pcbs-envueltos.png)  
+
+
