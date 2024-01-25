@@ -1092,5 +1092,19 @@ En total hay 20 PCBs
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-pcb-03-muchos.png)  
 
+### Primer prototipo
 
+Ya he soldado el primer prototipo. Esta es la parte superior
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-placa-01-front.png)  
+
+Y esta la inferior
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-placa-02-back.png)  
+
+Y así es como queda conectada a la Alhambra-II:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-placa-03-alhambra.png)  
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-placa-04-alhambra.gif)  
 
