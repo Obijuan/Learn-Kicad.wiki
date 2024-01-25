@@ -1078,4 +1078,19 @@ Y ya por fin... lo abrimos y ¡¡tachán!!!!! LOS PCBS!!!! oooohhhhhhh qué boni
 
 ![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-unboxing-6-pcbs-abiertos.png)  
 
+### PCB
+
+Así es como ha quedado la cara frontal del PCB
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-pcb-01-front.png)  
+
+Y así la cara posterior:
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-pcb-02-back.png)  
+
+En total hay 20 PCBs
+
+![](https://github.com/Obijuan/Learn-Kicad/blob/main/wiki/log/2024-01-25-pcb-03-muchos.png)  
+
+
 
